@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b1020" />
+      <stop offset="0.55" stop-color="#0d1117" />
+      <stop offset="1" stop-color="#111827" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1110 20) rotate(135) scale(360 260)">
+      <stop stop-color="#22d3ee" stop-opacity="0.45" />
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 330) rotate(-35) scale(420 260)">
+      <stop stop-color="#8b5cf6" stop-opacity="0.42" />
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 300) rotate(-90) scale(260 180)">
+      <stop stop-color="#34d399" stop-opacity="0.2" />
+      <stop offset="1" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="92" y1="0" x2="300" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" />
+      <stop offset="0.55" stop-color="#60a5fa" />
+      <stop offset="1" stop-color="#a78bfa" />
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#94a3b8" fill-opacity="0.12" />
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="48" />
+    </filter>
+    <clipPath id="round">
+      <rect width="1280" height="320" rx="24" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1280" height="320" fill="url(#bg)" />
+    <rect width="1280" height="320" fill="url(#dots)" />
+    <rect width="1280" height="320" fill="url(#glowCyan)" />
+    <rect width="1280" height="320" fill="url(#glowViolet)" />
+    <rect width="1280" height="320" fill="url(#glowGreen)" />
+
+    <g opacity="0.5" filter="url(#soft)">
+      <circle cx="1090" cy="56" r="120" fill="#22d3ee" fill-opacity="0.35" />
+      <circle cx="150" cy="290" r="130" fill="#8b5cf6" fill-opacity="0.3" />
+    </g>
+
+    <text x="92" y="142" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="70" font-weight="800" fill="#f8fafc" letter-spacing="-1.5">LongerTM</text>
+    <rect x="94" y="170" width="86" height="4" rx="2" fill="url(#accent)" />
+    <text x="94" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" fill="#94a3b8">Developer · Local-first AI · Open source</text>
+
+    <g transform="translate(840 84)">
+      <rect width="356" height="156" rx="14" fill="#0d1117" fill-opacity="0.78" stroke="#30363d" />
+      <circle cx="26" cy="24" r="5" fill="#ff5f56" />
+      <circle cx="44" cy="24" r="5" fill="#ffbd2e" />
+      <circle cx="62" cy="24" r="5" fill="#27c93f" />
+      <line x1="0" y1="42" x2="356" y2="42" stroke="#30363d" stroke-opacity="0.7" />
+      <g font-family="Cascadia Code, Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14.5">
+        <text x="24" y="76" fill="#94a3b8"><tspan fill="#22d3ee">&gt;</tspan> <tspan fill="#e2e8f0">building small tools</tspan></text>
+        <text x="24" y="104" fill="#94a3b8"><tspan fill="#22d3ee">&gt;</tspan> <tspan fill="#e2e8f0">local-first &amp; private by default</tspan></text>
+        <text x="24" y="132" fill="#94a3b8"><tspan fill="#22d3ee">&gt;</tspan> <tspan fill="#e2e8f0">open source &amp; reproducible</tspan></text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="23.25" stroke="#30363d" stroke-opacity="0.85" stroke-width="1.5" />
+</svg>
